@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate (Catrin Cristina Filbig) - Premier Properties in Berlin</title>
+    <style>
+        /* Global Styles */
+        body { font-family: 'Open Sans', sans-serif; margin: 0; padding: 0; background-color: #FFFFFF; color: #333; }
+        h1, h2 { font-family: 'Montserrat', sans-serif; }
+        a { color: #007BFF; text-decoration: none; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .btn { background-color: #007BFF; color: #FFFFFF; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; transition: background 0.3s; }
+        .btn:hover { background-color: #0056b3; }
+        .btn-red { background-color: #DC3545; }
+        .btn-red:hover { background-color: #c82333; }
+        .accent-brown { color: #8B4513; border-color: #8B4513; }
+        .section { padding: 60px 0; }
+        .hero { background-image: url('berlin-skyline.jpg'); background-size: cover; height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; color: #FFFFFF; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: #F8F9FA; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-top: 4px solid #8B4513; }
+        .card img { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; }
+        .testimonial { font-style: italic; text-align: center; margin: 20px 0; color: #8B4513; }
+        @media (max-width: 768px) { .hero h1 { font-size: 2rem; } .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header style="background: #FFFFFF; padding: 20px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100;">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <h2 style="color: #007BFF;">Real Estate <span style="color: #8B4513;">(Catrin Cristina Filbig)</span></h2>
+            <nav>
+                <a href="#home">Home</a> | <a href="#properties">Properties</a> | <a href="#services">Services</a> | <a href="#about">About</a> | <a href="#blog">Blog</a> | <a href="#contact">Contact</a>
+            </nav>
+            <input type="text" placeholder="Search properties..." style="padding: 5px; border: 1px solid #007BFF; border-radius: 5px;">
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Your Gateway to Berlin's Premier Properties</h1>
+            <p>Expert real estate services by Catrin Cristina Filbig for local and international buyers, investors, families, and renters.</p>
+            <button class="btn">Search Properties</button>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="section">
+        <div class="container">
+            <h2>Featured Properties</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="property1.jpg" alt="Modern Apartment in Mitte">
+                    <h3>Modern Apartment in Mitte</h3>
+                    <p>3 Bedrooms, €1,200,000</p>
+                    <button class="btn">View Details</button>
+                </div>
+                <div class="card">
+                    <img src="property2.jpg" alt="Family Home in Kreuzberg">
+                    <h3>Family Home in Kreuzberg</h3>
+                    <p>4 Bedrooms, €2,500,000</p>
+                    <button class="btn">View Details</button>
+                </div>
+                <div class="card">
+                    <img src="property3.jpg" alt="Investment Property in Prenzlauer Berg">
+                    <h3>Investment Property in Prenzlauer Berg</h3>
+                    <p>Commercial Space, €800,000</p>
+                    <button class="btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section" style="background: #F8F9FA;">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>For Buyers</h3>
+                    <p>Personalized property searches and buying guidance in Berlin.</p>
+                </div>
+                <div class="card">
+                    <h3>For Investors</h3>
+                    <p>High-yield investment opportunities and market analysis.</p>
+                </div>
+                <div class="card">
+                    <h3>For Families</h3>
+                    <p>Safe, spacious homes in family-friendly neighborhoods.</p>
+                </div>
+                <div class="card">
+                    <h3>For Renters</h3>
+                    <p>Short- and long-term rentals with flexible terms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonial">
+                <p>"Catrin Cristina Filbig made our move to Berlin seamless. Highly professional!"</p>
+                <cite>- International Investor</cite>
+            </div>
+            <div class="testimonial">
+                <p>"Found the perfect family home thanks to her local expertise."</p>
+                <cite>- Local Family</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="text-align: center; background: #DC3545; color: #FFFFFF;">
+        <div class="container">
+            <h2>Ready to Find Your Berlin Property?</h2>
+            <button class="btn btn-red" style="background: #FFFFFF; color: #DC3545;">Contact Us</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: #333; color: #FFFFFF; padding: 20px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2023 Real Estate (Catrin Cristina Filbig). All rights reserved.</p>
+            <p>Contact: info@realestateberlin.com | +49 123 456 789</p>
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+</body>
+</html>
